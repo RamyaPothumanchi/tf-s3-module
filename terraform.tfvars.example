@@ -1,0 +1,3 @@
+create_bucket = true
+region        = "us-east-1"
+bucket        = "example-secure-bucket"
